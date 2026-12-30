@@ -1,7 +1,8 @@
 SORA 80
 Copyright (c) 2026 Gary-KU and SORA-80 contributors
 
-Hardware design files under hardware/ and mechanical/ are licensed under
+Hardware designs under hardware/, mechanical/ and variants/tiky-ips/mechanical/
+(including parametric CAD) are licensed under
 CERN-OHL-P-2.0. This includes the parametric enclosure design.
 Source location https://github.com/Gary-KU/SORA-80
 The firmware and standalone utility software are licensed under MIT.

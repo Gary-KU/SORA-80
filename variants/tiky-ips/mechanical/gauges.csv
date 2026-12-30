@@ -1,0 +1,14 @@
+gauge,obstacle,gap_mm,intersection_mm3
+Native_TP_15P_feed,Adapter,1.2346,0
+Native_TP_15P_plug,Tiky_U4,0.1,0
+Native_TP_15P_plug,Adapter,0.9,0
+Native_TP_15P_plug,ESP,1.5,0
+TP_dL-0.5_deeper0.0,Adapter,0.1111,0
+TP_dL-0.5_deeper0.2,Adapter,0.02352,0
+TP_dL+0.0_deeper0.4,Adapter,0.17244,0
+TP_dL-1.0_deeper0.0,Adapter,0.0,0.018019
+Native_LCD_21P_feed,Adapter,1.077,0
+LCD_feed,TP_feed,3.3284,0
+Native_LCD_21P_plug,Tiky_U5,0.1,0
+Native_LCD_21P_plug,Adapter,0.9,0
+Native_LCD_21P_plug,ESP,1.5,0

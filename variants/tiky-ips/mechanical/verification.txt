@@ -1,0 +1,137 @@
+front ok
+rear ok
+['FFC40 neutral axis', 5.7199582647114795, 7.0685834705770345, 27.21145826471148, 'radius', 2.25, 'inner', 2.175, 'tip end clearance', 0.7199582647114795, 'outer y', -31.386458264711482]
+['wire centreline length', -30.2415, 45.8523]
+['wire centreline length', -23.0415, 36.9523]
+['boss', 24, 'bore volume', 0.0]
+['boss', 124, 'bore volume', 0.0]
+['boss', 218, 'bore volume', 0.0]
+['boss', 328, 'bore volume', 0.0]
+['01_Face', True, True, 1, [87.6, 87.6, 15.55], 17629.2]
+['02_Back', True, True, 1, [87.598, 87.594, 15.6], 18139.1]
+['03_Key', True, True, 1, [4.765, 6.27, 2.74], 44.7]
+['04_Carrier', True, True, 1, [39.6, 45.0, 1.9], 1250.1]
+['05_Foot', True, True, 1, [52.5, 52.484, 1.06], 412.0]
+key travel to 0.55 mm clear
+STEP ok
+['nominal thread engagement mm3', 'Fix_1', 1.5121]
+['nominal thread engagement mm3', 'Fix_2', 1.5121]
+['nominal thread engagement mm3', 'Fix_3', 1.5121]
+['nominal thread engagement mm3', 'Fix_4', 1.5121]
+['intersections', []]
+['STEP readback', 110, 110, True, 30.900000100000064]
+Cap gap Speaker 0.8985
+Cap gap 01_Face 0.54
+Cap gap U14 0.775
+Cap gap R10 1.2
+Cap gap C59 1.6086
+Cap gap C61 0.8
+Cap gap R37 4.06014
+Cap gap D2 0.95
+Cap gap C16 1.725
+SD gap C55 2.0232
+SD gap C56 2.0232
+SD gap R32 2.0232
+SD gap R31 2.0232
+SD gap R36 1.4965
+clearance QI 02_Back 0.1
+clearance QI 04_Carrier 0.35
+clearance QI Cell 1.2
+clearance 04_Carrier Cell 0.2
+clearance 04_Carrier 02_Back 0.18
+clearance C40 C41 0.8
+clearance C40 U10 1.0
+clearance C40 02_Back 5.27867
+clearance C40 Mic_seal 5.37867
+clearance J3_1_wire 04_Carrier 0.65
+clearance J3_1_wire 02_Back 0.35
+clearance J3_1_wire Cell 1.5
+clearance J3_1_wire J3_2_wire 0.9
+clearance J3_1_wire C32 2.63236
+clearance J3_1_wire C51 2.40293
+clearance J3_1_wire C52 3.59294
+clearance J3_2_wire 04_Carrier 0.65
+clearance J3_2_wire 02_Back 0.35
+clearance J3_2_wire Cell 1.5
+clearance J3_2_wire C33 4.25
+clearance J3_2_wire C52 3.59294
+probe clearance battery-slot 01_Face 0.59
+probe clearance battery-slot 02_Back 0.59
+probe clearance battery-slot PCB 0.6
+probe clearance battery-slot J6 8.91608
+probe clearance speaker-pocket 01_Face 0.9
+probe clearance speaker-pocket 02_Back 1.56189
+probe clearance speaker-pocket PCB 0.4
+probe clearance speaker-pocket J6 0.15548
+['gap', 'TS2_100k', 'PCB', 1.73]
+['gap', 'TS2_100k', 'J9_2', 5.8425]
+['gap', 'Cell', 'J9_1', 1.35]
+['gap', 'Cell', 'J10_2', 1.35]
+['gap', 'Cell', 'Jack', 7.1721]
+['gap', 'Speaker', 'D2', 0.8]
+['gap', 'Speaker', 'Cap', 0.8985]
+['gap', 'Panel_body', '01_Face', 0.49]
+['gap', 'Panel_body', 'Adapter', 2.4]
+['gap', 'Cell', 'PCB', 2.25]
+['gap', 'Cell', '02_Back', 1.6]
+['gap', 'Cell', '04_Carrier', 0.2]
+['gap', 'Cell', 'J8_2', 2.4021]
+['gap', 'NTC_10K', 'PCB', 1.73]
+['gap', 'NTC_10K', '04_Carrier', 8.7]
+['gap', 'Adapter', '01_Face', 0.2]
+['gap', 'Adapter', 'Cap', 1.1484]
+['gap', 'Adapter', 'ESP', 2.6]
+['gap', 'Adapter', 'SD', 4.05]
+['driver probe', 24, []]
+['driver probe', 124, []]
+['driver probe', 218, []]
+['driver probe', 328, []]
+['Tiky gap', 'ESP', '01_Face', 1.6444]
+['Tiky gap', 'ESP', 'Panel_body', 6.6]
+['Tiky gap', 'Tiky_U4', 'ESP', 0.6213]
+['Tiky gap', 'Tiky_U5', 'ESP', 0.6]
+['Tiky gap', 'Tiky_C2', 'Tiky_U3', 0.135]
+['Tiky gap', 'Tiky_C5', 'Tiky_U3', 1.464]
+['Tiky gap', 'Adapter', 'Panel_body', 2.4]
+['Tiky gap', 'J1', 'SD', 2.05]
+['Tiky gap', 'J1', 'PCB', 4.0]
+['Tiky gap', 'FFC40', 'SD', 3.15]
+['Tiky gap', 'FFC40', '01_Face', 0.9431]
+['Tiky gap', 'FFC40', 'PCB', 0.6]
+['Tiky gap', 'Adapter', 'Speaker', 8.25]
+['Tiky gap', 'Frame', '01_Face', 0.2]
+['axial probe', 'Frame', 0]
+['axial probe', 'Panel_body', 0]
+['axial probe', 'Adapter', 0]
+['axial probe', 'Tiky_U4', 0]
+['axial probe', 'Tiky_U5', 0]
+['axial probe', 'J1', 0]
+['axial probe', 'Tiky_U3', 0]
+['axial probe', 'Tiky_Q1', 0]
+['corner range', 256, 'main leg', 5.26288, 6.17704]
+['corner range', 256, 'adapter leg', 26.75438, 27.66854]
+['corner range', 256, 'neutral R', 2.15, 2.35]
+['corner range', 256, 'inner R', 2.075, 2.275]
+['corner range', 256, 'reinforcement clearance', 0.26288, 1.17704]
+['corner range', 256, 'lower exposed straight', 2.26288, 3.17704]
+['corner range', 256, 'outside radius', 40.58768, 41.28854]
+['corner range', 256, 'wall reserve', 0.36146, 1.06232]
+['FPC', 'straight approach', 'before joining boards', []]
+['FPC', 'open latch envelope', 'before joining boards', []]
+['J1', 'straight approach', 'before joining boards', []]
+['J1', 'open latch envelope', 'before joining boards', []]
+['rear approach subset', 'FFC40', '1 mm increments', 0.0]
+['rear approach subset', 'PCB', '1 mm increments', 0.0]
+['rear approach subset', 'FPC', '1 mm increments', 0.0]
+['rear approach subset', 'USB', '1 mm increments', 0.0]
+['rear approach subset', 'SD', '1 mm increments', 0.0]
+['rear approach subset', 'PWR', '1 mm increments', 0.0]
+['rear approach subset', 'Cap', '1 mm increments', 0.0]
+['rear approach subset', 'ESP', '1 mm increments', 0.0]
+['J1 edge land', 0.34999999999999964, 'tip to edge clearance vertical', 0.6]
+['Ear + circuit board envelope volume', 2668.9910192831585]
+['native screen tail slot gauge', 'U4', 5.25, 'x 1.2', []]
+['native screen tail slot gauge', 'U5', 7.05, 'x 1.2', []]
+['ESP body XY min max', -9.001180982, 9.000780982, 12.399005501000001, 37.899954499]
+['silk band on adapter XY, projected intersection mm2', 78.27753]
+['mechanical check only; projected overlap does not measure RF or copper clearance']

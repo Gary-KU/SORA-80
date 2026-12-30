@@ -1,5 +1,7 @@
 # SORA 80
 
+**[Tiky 1.5 英寸 IPS 机械版](variants/tiky-ips/)** 已加入两条原生排线、更新后的前壳和 [装配复核](variants/tiky-ips/mechanical/native-fit.md)。以下为原有 R5 AMOLED 方案，两个版本请分开使用。
+
 一款基于 ESP32-S3 的圆形手持语音终端。可编辑的嘉立创 EDA 专业版工程、CadQuery 结构源文件与 ESP-IDF 验证固件。
 
 **R5 研究样机，暂不建议直接投板或购买配套裸屏。** 主板为 R4B，新增 Arc31D 屏幕转接板与 R5 前壳。两块板均已通过嘉立创 CLI 离线导出、重新导入及 PCB 检查。尚未验证实物屏幕、排线、温升、音量、录音质量或整机功耗。

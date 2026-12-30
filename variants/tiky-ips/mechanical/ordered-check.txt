@@ -1,0 +1,15 @@
+STEP readback verified. 14 groups / 112 named bodies. Individual volume delta < 0.005 mm3 and centre of mass displacement < 0.0001 mm relative to SORA80_IPS_Tails.step. Static placements only.
+01_Front_shell: 01_Face
+02_Key_speaker_seal: 03_Key, Speaker, Acoustic_seal
+03_IPS_display: Panel_body, Frame, Display, Panel_bond
+04_Tiky_adapter: Adapter, J1, Tiky_U3, Tiky_C2, Tiky_C5, Tiky_Q1, Tiky_U4, Tiky_U5, Adapter_bond_1, Adapter_bond_2, Adapter_bond_3, Adapter_bond_4, Adapter_bond_5, Adapter_bond_6, Native_LCD_21P, Native_TP_15P
+05_FFC40: FFC40
+06_Mainboard: PCB, USB, SD, PWR, Jack, Cap, ESP, J2, J6, FPC, C16, C17, C2, C32, C33, C34, C35, C40, C41, C51, C52, C55, C56, C57, C58, C59, C60, C61, C65, C66, C67, C68, D2, L1, Q2, R10, R11, R12, R20, R31, R32, R33, R34, R35, R36, R37, R38, R39, R40, R41, R42, R43, R44, R45, R46, R47, R48, U10, U13, U14, U15, U7, R49, R50, U3, J8_1, J8_2, R51, J9_1, J9_2, J10_1, J10_2
+07_Rear_shell: 02_Back
+08_Qi_receiver: QI
+09_Insulating_carrier: 04_Carrier
+10_Battery_NTC: Cell, NTC_10K, TS2_100k
+11_Mic_seal: Mic_seal
+12_Wire_envelopes: J3_1_wire, J3_2_wire, NTC_pair
+13_Screws: Fix_1, Fix_3, Fix_2, Fix_4
+14_Foot: 05_Foot
