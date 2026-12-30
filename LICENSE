@@ -1,0 +1,14 @@
+SORA 80
+Copyright (c) 2026 Gary-KU and SORA-80 contributors
+
+Hardware design files under hardware/ and mechanical/ are licensed under
+CERN-OHL-P-2.0. This includes the parametric enclosure design.
+Source location https://github.com/Gary-KU/SORA-80
+The firmware and standalone utility software are licensed under MIT.
+Original documentation, illustrations and measurement reports are licensed
+under CC-BY-4.0. Include attribution and identify changes when redistributing.
+See LICENSES/ for the full license texts.
+
+These terms cover the contributors' own work. Third-party part libraries,
+trademarks, referenced data sheets and toolchains remain under their own terms.
+This prototype is provided without warranty.

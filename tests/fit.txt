@@ -1,0 +1,132 @@
+front ok
+rear ok
+['wire centreline length', -30.2415, 45.8523]
+['wire centreline length', -23.0415, 36.9523]
+['FFC y0, y1, tangent, R', -26.34, -4.4, -28.75716844837174, 2.3]
+['boss', 24, 'bore volume', 0.0]
+['boss', 124, 'bore volume', 0.0]
+['boss', 218, 'bore volume', 0.0]
+['boss', 328, 'bore volume', 0.0]
+['01_Face', True, True, 1, [87.6, 87.6, 13.75], 17152.0]
+['02_Back', True, True, 1, [87.598, 87.594, 15.6], 18139.1]
+['03_Key', True, True, 1, [4.765, 6.27, 2.74], 44.7]
+['04_Carrier', True, True, 1, [39.6, 45.0, 1.9], 1250.1]
+['05_Foot', True, True, 1, [52.5, 52.484, 1.06], 412.0]
+key travel to 0.55 mm clear
+STEP ok
+['nominal thread engagement mm3', 'Fix_1', 1.5121]
+['nominal thread engagement mm3', 'Fix_2', 1.5121]
+['nominal thread engagement mm3', 'Fix_3', 1.5121]
+['nominal thread engagement mm3', 'Fix_4', 1.5121]
+['intersections', []]
+['STEP readback', 116, 116, True, 29.114000100000002]
+Cap gap Speaker 0.8985
+Cap gap 01_Face 0.54
+Cap gap U14 0.775
+Cap gap R10 1.2
+Cap gap C59 1.6086
+Cap gap C61 0.8
+Cap gap R37 4.06014
+Cap gap D2 0.95
+Cap gap C16 1.725
+SD gap C55 2.0232
+SD gap C56 2.0232
+SD gap R32 2.0232
+SD gap R31 2.0232
+SD gap R36 1.4965
+clearance QI 02_Back 0.1
+clearance QI 04_Carrier 0.35
+clearance QI Cell 1.2
+clearance 04_Carrier Cell 0.2
+clearance 04_Carrier 02_Back 0.18
+clearance C40 C41 0.8
+clearance C40 U10 1.0
+clearance C40 02_Back 5.27867
+clearance C40 Mic_seal 5.37867
+clearance J3_1_wire 04_Carrier 0.65
+clearance J3_1_wire 02_Back 0.35
+clearance J3_1_wire Cell 1.5
+clearance J3_1_wire J3_2_wire 0.9
+clearance J3_1_wire C32 2.63236
+clearance J3_1_wire C51 2.40293
+clearance J3_1_wire C52 3.59294
+clearance J3_2_wire 04_Carrier 0.65
+clearance J3_2_wire 02_Back 0.35
+clearance J3_2_wire Cell 1.5
+clearance J3_2_wire C33 4.25
+clearance J3_2_wire C52 3.59294
+probe clearance battery-slot 01_Face 0.59
+probe clearance battery-slot 02_Back 0.59
+probe clearance battery-slot PCB 0.6
+probe clearance battery-slot J6 8.91608
+probe clearance speaker-pocket 01_Face 0.9
+probe clearance speaker-pocket 02_Back 1.56189
+probe clearance speaker-pocket PCB 0.4
+probe clearance speaker-pocket J6 0.15548
+['gap', 'TS2_100k', 'PCB', 1.73]
+['gap', 'TS2_100k', 'J9_2', 5.8425]
+['gap', 'Cell', 'J9_1', 1.35]
+['gap', 'Cell', 'J10_2', 1.35]
+['gap', 'Cell', 'Jack', 7.1721]
+['gap', 'Speaker', 'D2', 0.8]
+['gap', 'Speaker', 'Cap', 0.8985]
+['gap', 'Panel_body', '01_Face', 0.485]
+['gap', 'Panel_body', 'Adapter', 1.53]
+['gap', 'FFC40', '01_Face', 1.1381]
+['gap', 'FFC40', 'Adapter', 0.925]
+['gap', 'FFC40', 'PCB', 0.925]
+['gap', 'FFC40', 'C17', 4.025]
+['gap', 'FFC40', 'SD', 3.575]
+['gap', 'Cell', 'PCB', 2.25]
+['gap', 'Cell', '02_Back', 1.6]
+['gap', 'Cell', '04_Carrier', 0.2]
+['gap', 'Cell', 'J8_2', 2.4021]
+['gap', 'NTC_10K', 'PCB', 1.73]
+['gap', 'NTC_10K', '04_Carrier', 8.7]
+['gap', 'Adapter', '01_Face', 0.2]
+['gap', 'Adapter', 'Cap', 4.6117]
+['gap', 'Adapter', 'ESP', 3.2]
+['gap', 'Adapter', 'SD', 4.65]
+['driver probe', 24, []]
+['driver probe', 124, []]
+['driver probe', 218, []]
+['driver probe', 328, []]
+['R5 gap', 'J2_OCN', '01_Face', 1.2]
+['R5 gap', 'J2_OCN', 'Panel_body', 6.6158]
+['R5 gap', 'J2_OCN', 'PCB', 7.6]
+['R5 gap', 'J2_OCN', 'ESP', 17.7217]
+['R5 gap', 'J2_OCN', 'Adapter', 0.0]
+['R5 gap', 'Flex31', '01_Face', 0.3311]
+['R5 gap', 'Flex31', 'Panel_body', 0.26]
+['R5 gap', 'Flex31', 'PCB', 7.8]
+['R5 gap', 'Flex31', 'ESP', 7.7556]
+['R5 gap', 'Flex31', 'Adapter', 0.2]
+['R5 gap', 'Panel_port', '01_Face', 4.4631]
+['R5 gap', 'Panel_port', 'Panel_body', 0.16]
+['R5 gap', 'Panel_port', 'PCB', 7.87]
+['R5 gap', 'Panel_port', 'ESP', 5.0316]
+['R5 gap', 'Panel_port', 'Adapter', 0.27]
+['R5 gap', 'A_U1', '01_Face', 4.4697]
+['R5 gap', 'A_U1', 'Panel_body', 2.53]
+['R5 gap', 'A_U1', 'PCB', 5.15]
+['R5 gap', 'A_U1', 'ESP', 3.6972]
+['R5 gap', 'A_U1', 'Adapter', 0.0]
+['R5 gap', 'A_L1', '01_Face', 3.8107]
+['R5 gap', 'A_L1', 'Panel_body', 2.53]
+['R5 gap', 'A_L1', 'PCB', 5.35]
+['R5 gap', 'A_L1', 'ESP', 4.0125]
+['R5 gap', 'A_L1', 'Adapter', 0.0]
+['R5 gap', 'A_C1', '01_Face', 8.2058]
+['R5 gap', 'A_C1', 'Panel_body', 2.53]
+['R5 gap', 'A_C1', 'PCB', 5.2]
+['R5 gap', 'A_C1', 'ESP', 2.0385]
+['R5 gap', 'A_C1', 'Adapter', 0.0]
+['R5 gap', 'A_C2', '01_Face', 2.0112]
+['R5 gap', 'A_C2', 'Panel_body', 2.53]
+['R5 gap', 'A_C2', 'PCB', 5.2]
+['R5 gap', 'A_C2', 'ESP', 9.2339]
+['R5 gap', 'A_C2', 'Adapter', 0.0]
+['R5 gap', 'Adapter', '01_Face', 0.2]
+['R5 gap', 'Adapter', 'Panel_body', 1.53]
+['R5 gap', 'Adapter', 'PCB', 6.6]
+['R5 gap', 'Adapter', 'ESP', 3.2]

@@ -1,0 +1,141 @@
+[
+  {
+    "type": "warn",
+    "rule": "SHOWDANDLING",
+    "primitives": [
+      {
+        "primitiveId": "w20487",
+        "sheet": "3730217b6c6b5718",
+        "name": "$1N20487"
+      }
+    ]
+  },
+  {
+    "type": "warn",
+    "rule": "SHOWDANDLING",
+    "primitives": [
+      {
+        "primitiveId": "w20485",
+        "sheet": "3730217b6c6b5718",
+        "name": "$1N20485"
+      }
+    ]
+  },
+  {
+    "type": "warn",
+    "rule": "SHOWDANDLING",
+    "primitives": [
+      {
+        "primitiveId": "w20481",
+        "sheet": "3730217b6c6b5718",
+        "name": "$1N20481"
+      }
+    ]
+  },
+  {
+    "type": "warn",
+    "rule": "SHOWDANDLING",
+    "primitives": [
+      {
+        "primitiveId": "w20479",
+        "sheet": "3730217b6c6b5718",
+        "name": "$1N20479"
+      }
+    ]
+  },
+  {
+    "type": "warn",
+    "rule": "SHOWDANDLING",
+    "primitives": [
+      {
+        "primitiveId": "w20493",
+        "sheet": "3730217b6c6b5718",
+        "name": "$1N20493"
+      }
+    ]
+  },
+  {
+    "type": "warn",
+    "rule": "SHOWDANDLING",
+    "primitives": [
+      {
+        "primitiveId": "w20491",
+        "sheet": "3730217b6c6b5718",
+        "name": "$1N20491"
+      }
+    ]
+  },
+  {
+    "type": "warn",
+    "rule": "SHOWDANDLING",
+    "primitives": [
+      {
+        "primitiveId": "w20459",
+        "sheet": "3730217b6c6b5718",
+        "name": "$1N20459"
+      }
+    ]
+  },
+  {
+    "type": "warn",
+    "rule": "SHOWDANDLING",
+    "primitives": [
+      {
+        "primitiveId": "w20426",
+        "sheet": "3730217b6c6b5718",
+        "name": "$1N20426"
+      }
+    ]
+  },
+  {
+    "type": "warn",
+    "rule": "SHOWDANDLING",
+    "primitives": [
+      {
+        "primitiveId": "w20424",
+        "sheet": "3730217b6c6b5718",
+        "name": "$1N20424"
+      }
+    ]
+  },
+  {
+    "type": "warn",
+    "rule": "SHOWDANDLING",
+    "primitives": [
+      {
+        "primitiveId": "w20416",
+        "sheet": "3730217b6c6b5718",
+        "name": "$1N20416"
+      }
+    ]
+  },
+  {
+    "type": "warn",
+    "rule": "SHOWDANDLING",
+    "primitives": [
+      {
+        "primitiveId": "w20475",
+        "sheet": "3730217b6c6b5718",
+        "name": "$1N20475"
+      }
+    ]
+  },
+  {
+    "type": "warn",
+    "rule": "CHECKFLOATPIN",
+    "primitives": [
+      {
+        "primitiveId": "ie1-e105",
+        "sheet": "3730217b6c6b5718",
+        "designator": "J1",
+        "name": "MP"
+      },
+      {
+        "primitiveId": "ie1-e110",
+        "sheet": "3730217b6c6b5718",
+        "designator": "J1",
+        "name": "MP"
+      }
+    ]
+  }
+]

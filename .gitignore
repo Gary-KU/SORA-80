@@ -1,0 +1,6 @@
+build/
+sdkconfig*
+__pycache__/
+*.log
+*.bak
+.DS_Store

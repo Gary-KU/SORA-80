@@ -1,0 +1,5 @@
+* -text
+*.epro2 binary
+*.png binary
+*.stl binary
+*.step -text
